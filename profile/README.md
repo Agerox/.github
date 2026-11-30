@@ -1,6 +1,6 @@
 # Agerox
 
-Equipo de la ETSIT de la Universidad Politécnica de Madrid, **ganador del reto de Acerinox en el IndesIAhack 2026** 🏆
+Equipo de la ETSIT de la Universidad Politécnica de Madrid, **ganador del reto de Acerinox en el IndesIAhack 2026**
 
 En 48 horas construimos un asistente para el equipo comercial de una siderúrgica. Entiende cómo pide el cliente
 («planchas de 2 por 1 en ocho décimas, inox A2, con papel»), lo traduce a datos y responde con **bultos reales del
